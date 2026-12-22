@@ -3006,10 +3006,10 @@ bool AzimuthalAverageNew::DoCalculation( ) {
                 RASTR_output_params.all_parameters[current_counter].image_shift_y                      = 0.0f;
 
                 if ( current_counter % 2 == 1 ) {
-                    RASTR_output_params.all_parameters[current_counter].assigned_subset == 1; // Odd particle number
+                    RASTR_output_params.all_parameters[current_counter].assigned_subset = 1; // Odd particle number
                 }
                 else {
-                    RASTR_output_params.all_parameters[current_counter].assigned_subset == 2; // Even particle number
+                    RASTR_output_params.all_parameters[current_counter].assigned_subset = 2; // Even particle number
                 }
             }
         }
